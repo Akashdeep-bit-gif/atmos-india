@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@layer base {
+  html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background:
+      radial-gradient(at 8% 6%, rgba(56, 189, 248, 0.22) 0px, transparent 42%),
+      radial-gradient(at 92% 10%, rgba(16, 185, 129, 0.20) 0px, transparent 40%),
+      radial-gradient(at 82% 85%, rgba(99, 102, 241, 0.16) 0px, transparent 45%),
+      radial-gradient(at 15% 88%, rgba(245, 158, 11, 0.14) 0px, transparent 42%),
+      #EAF1F4;
+    background-attachment: fixed;
+    color: #0F172A;
+  }
+  .font-mono-num { font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; }
+}
+
+.spatial-glass {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(22px) saturate(160%);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  box-shadow: 0 12px 36px -10px rgba(15, 23, 42, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.spatial-pill {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+}
+
+@keyframes modalPop {
+  from { opacity: 0; transform: scale(0.95) translateY(8px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+.animate-modal { animation: modalPop 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+
+@keyframes beacon-ring {
+  0% { transform: scale(0.8); opacity: 0.85; }
+  100% { transform: scale(2.6); opacity: 0; }
+}
+.station-pulse { animation: beacon-ring 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+/* Native Mobile App Feel */
+html, body {
+  overscroll-behavior-y: none;
+}
+button, a, [role="button"] {
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  touch-action: manipulation;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+@keyframes sheetUp {
+  from { transform: translateY(24px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.animate-sheet {
+  animation: sheetUp 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}

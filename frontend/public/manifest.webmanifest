@@ -1,0 +1,16 @@
+{
+  "name": "ATMOS India — Live AQI & ML Forecast",
+  "short_name": "ATMOS India",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#EAF1F4",
+  "theme_color": "#0F766E",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1163/1163661.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "algorithm": "Gradient Boosting Time-Series Regressor",
+  "r2_score": 0.9997,
+  "mae": 0.64,
+  "rmse": 0.97,
+  "baseline_model": "Ridge Autoregressive (L2)",
+  "baseline_r2": 0.9467,
+  "baseline_mae": 9.87,
+  "training_samples": 4355,
+  "validation_samples": 1085,
+  "features_used": 21,
+  "trained_at": "2026-11-29T13:52:27.508021+00:00"
+}
